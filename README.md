@@ -90,7 +90,7 @@ Najbolji model prepoznaje oko 70% lakših, 41% teških i 26% smrtnih nezgoda. Pr
 ## Struktura foldera
 
 ```
-.
+uk-road-accident-classification/
 ├── exploring_dataset.ipynb      # ceo projekat
 └── README.md
 ```
